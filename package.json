@@ -1,0 +1,22 @@
+{
+  "name": "git-rings",
+  "version": "0.1.0",
+  "description": "Cut your repo open. Count the rings.",
+  "type": "module",
+  "bin": { "git-rings": "bin/git-rings.js" },
+  "exports": {
+    ".": "./src/index.js",
+    "./git": "./src/sources/git.js",
+    "./github": "./src/sources/github.js"
+  },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "test": "node --test",
+    "gallery": "node site/gallery.js"
+  },
+  "keywords": ["git", "git-history", "visualization", "generative-art", "svg", "readme", "cli", "tree-rings", "dendrochronology"],
+  "repository": { "type": "git", "url": "git+https://github.com/knutolof06/git-rings.git" },
+  "homepage": "https://knutolof06.github.io/git-rings/",
+  "license": "MIT"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "file": "rust-lang-rust",
+    "name": "rust-lang/rust",
+    "species": "Coast Redwood"
+  },
+  {
+    "file": "torvalds-linux",
+    "name": "torvalds/linux",
+    "species": "English Oak"
+  },
+  {
+    "file": "python-cpython",
+    "name": "python/cpython",
+    "species": "Snakewood"
+  },
+  {
+    "file": "elixir-lang-elixir",
+    "name": "elixir-lang/elixir",
+    "species": "Purpleheart"
+  },
+  {
+    "file": "facebook-react",
+    "name": "react/react",
+    "species": "Black Locust"
+  },
+  {
+    "file": "rails-rails",
+    "name": "rails/rails",
+    "species": "Bloodwood"
+  },
+  {
+    "file": "laravel-laravel",
+    "name": "laravel/laravel",
+    "species": "Baobab"
+  },
+  {
+    "file": "ziglang-zig",
+    "name": "ziglang/zig",
+    "species": "Zebrawood"
+  },
+  {
+    "file": "expressjs-express",
+    "name": "expressjs/express",
+    "species": "Black Locust"
+  },
+  {
+    "file": "openclaw-openclaw",
+    "name": "openclaw/openclaw",
+    "species": "Blue Mahoe"
+  },
+  {
+    "file": "atom-atom",
+    "name": "atom/atom",
+    "species": "Black Locust"
+  },
+  {
+    "file": "sindresorhus-awesome",
+    "name": "sindresorhus/awesome",
+    "species": "Paper Birch"
+  }
+]

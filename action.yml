@@ -1,0 +1,40 @@
+name: git-rings
+description: Draw your repo's history as tree rings and keep the picture in your README fresh.
+branding:
+  icon: target
+  color: green
+inputs:
+  output:
+    description: Where to save the SVG.
+    default: .github/rings.svg
+  style:
+    description: sign, or slice for only the wood on a transparent background.
+    default: sign
+  commit:
+    description: Commit and push the picture when it changed.
+    default: 'true'
+runs:
+  using: composite
+  steps:
+    - name: Fetch the whole history
+      shell: bash
+      run: |
+        if [ "$(git rev-parse --is-shallow-repository)" = true ]; then git fetch --unshallow --quiet; fi
+    - name: Cut
+      shell: bash
+      env:
+        RINGS_OUTPUT: ${{ inputs.output }}
+        RINGS_STYLE: ${{ inputs.style }}
+      run: node "$GITHUB_ACTION_PATH/bin/git-rings.js" --style="$RINGS_STYLE" --output="$RINGS_OUTPUT"
+    - name: Commit
+      if: inputs.commit == 'true'
+      shell: bash
+      env:
+        RINGS_OUTPUT: ${{ inputs.output }}
+      run: |
+        git add -- "$RINGS_OUTPUT"
+        if git diff --cached --quiet -- "$RINGS_OUTPUT"; then echo "No new rings."; exit 0; fi
+        git config user.name 'github-actions[bot]'
+        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+        git commit --quiet -m 'chore: grow the tree rings [skip ci]' -- "$RINGS_OUTPUT"
+        git push
