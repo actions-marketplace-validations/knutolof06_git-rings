@@ -113,6 +113,12 @@ Reading a local clone gives the full picture. `owner/name` uses GitHub's statist
 
 Then it grows as an Unidentified Pine. Pick a real tree with a good reason behind it and add one line to [src/species.js](src/species.js). [How to choose one](CONTRIBUTING.md).
 
+## This repo
+
+Still a sapling. The Action redraws it every week.
+
+<img src=".github/rings.svg" width="640" alt="The tree rings of git-rings itself">
+
 ## License
 
 [MIT](LICENSE)
