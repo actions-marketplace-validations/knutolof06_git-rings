@@ -1,5 +1,5 @@
 name: git-rings
-description: Draw your repo's history as tree rings and keep the picture in your README fresh.
+description: Draw your git history as tree rings and keep the picture in your README fresh.
 branding:
   icon: target
   color: green
