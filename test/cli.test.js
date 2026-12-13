@@ -204,7 +204,9 @@ describe('cli: terminal picture', () => {
     assert.doesNotMatch(cli([repo], { env: { FORCE_COLOR: '1', NO_COLOR: '1' } }).out, /\x1b/);
   });
   test('should keep every line of the picture reasonably short', () => {
-    for (const line of cli([repo]).out.split('\n')) assert.ok([...line].length <= 120, line);
+    // The "Keep it" hint repeats the path it was given, which can be any length.
+    const picture = cli([repo]).out.split('Keep it:')[0];
+    for (const line of picture.split('\n')) assert.ok([...line].length <= 120, line);
   });
 });
 
